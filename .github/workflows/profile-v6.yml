@@ -1,0 +1,56 @@
+name: Refresh public profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - assets/profile.cjs
+      - .github/workflows/profile-v6.yml
+      - .github/workflows/profile.yml
+permissions:
+  contents: write
+concurrency:
+  group: profile-images
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'esfahaniha/esfahaniha' && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Fetch quotes and animate the daily selection
+        run: node assets/profile.cjs daily
+      - name: Refresh the GitHub activity cards
+        id: stats
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node assets/profile.cjs refresh
+      - name: Save updated profile files
+        env:
+          STATS: ${{ steps.stats.outcome }}
+        run: |
+          git add -- assets/daily.svg
+          if [ "$STATS" = success ]; then
+            git add -- assets/{pulse.svg,orbit.svg,timeline.svg,activity.json,counts.md}
+            if [ -f index.html ]; then git add -- index.html; fi
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update quotes and contribution graphics"
+          git push origin HEAD:main
+      - name: Report unavailable statistics
+        if: steps.stats.outcome != 'success'
+        run: |
+          echo "::error::Previous stats preserved. Check the GitHub activity step above."
+          exit 1

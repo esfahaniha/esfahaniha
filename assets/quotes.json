@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25",
+  "entries": [
+    {
+      "author": "Oprah Winfrey",
+      "text": "Failure is just information and an opportunity to change your course.",
+      "title": "ZenQuotes.io",
+      "topic": "MOTIVATION"
+    },
+    {
+      "author": "Fred Brooks",
+      "text": "Maintenance cost is strongly affected by the number of users. More users find more bugs.",
+      "title": "Programming Quotes",
+      "topic": "ENGINEERING"
+    },
+    {
+      "author": "Rumi",
+      "text": "Everyone has been made for some particular work, and the desire for that work has been put in every heart.",
+      "title": "DummyJSON",
+      "topic": "MOTIVATION"
+    }
+  ]
+}

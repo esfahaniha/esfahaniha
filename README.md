@@ -14,7 +14,7 @@
   <a href="mailto:e4fahani@gmail.com"><img src="./assets/email.svg" height="38" alt="Email"></a>
   <a href="https://www.linkedin.com/in/a-esfahaniha"><img src="./assets/linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="https://t.me/esam_dpge"><img src="./assets/telegram.svg" height="38" alt="Telegram"></a>
-  <img src="./assets/discord.svg" height="38" alt="Discord" title="Discord · esam_dpge">
+  <a href="https://discord.com/users/901338014788235296"><img src="./assets/discord.svg" height="38" alt="Discord"></a>
   <a href="https://www.instagram.com/esam_dpge"><img src="./assets/instagram.svg" height="38" alt="Instagram"></a>
 </p>
 

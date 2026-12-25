@@ -1,0 +1,66 @@
+name: Refresh public profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - assets/profile.cjs
+      - assets/widths.json
+      - assets/*.woff
+
+permissions:
+  contents: write
+concurrency:
+  group: profile-images
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'esfahaniha/esfahaniha' && github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check the README and generator
+        run: |
+          grep -q '<!--activity:start-->' README.md || { echo "::error::Upload the new README.md to the repository root."; exit 1; }
+          grep -q '<!--activity:start-->' assets/profile.cjs || { echo "::error::Upload the updated assets/profile.cjs."; exit 1; }
+      - name: Refresh the 12-second quote slides
+        run: node assets/profile.cjs daily
+      - name: Read the public GitHub calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! node assets/profile.cjs refresh; then
+            echo "::warning::Calendar unavailable. Using the last verified snapshot."
+            git restore -- assets/activity.json
+            node assets/profile.cjs local
+          fi
+      - name: Update the README and remove generated files from the previous profile
+        run: |
+          git add -- README.md assets/{daily.svg,quotes.json,pulse.svg,orbit.svg,timeline.svg,activity.json}
+          if [ -f index.html ] && grep -Fq 'id="quotes" aria-label="Daily quotes"' index.html && grep -Fq 'id="columns"' index.html && grep -Fq 'id="discord"' index.html && grep -Fq 'AmirHossein Esfahaniha' index.html; then
+            git rm -- index.html
+          fi
+          if [ -f assets/overview.svg ] && grep -Fq 'Explore activity' assets/overview.svg && grep -Fq 'Monthly contributions' assets/overview.svg; then
+            git rm -- assets/overview.svg
+          fi
+          for f in assets/month-{01..12}.svg; do
+            if [ -f "$f" ] && grep -Fq 'width="65" height="180" viewBox=' "$f" && grep -Fq 'active day' "$f"; then
+              git rm -- "$f"
+            fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update profile quotes and monthly contributions"
+          git push origin HEAD:main

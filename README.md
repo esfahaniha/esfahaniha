@@ -54,27 +54,6 @@ Right now, I’m exploring **Kubernetes**, **Ansible** and **infrastructure secu
   <img src="./assets/timeline.svg" width="96%" alt="Monthly contributions over the past twelve calendar months. Details below.">
 </p>
 
-<!--activity:start-->
-<details>
-<summary><strong>Monthly breakdown</strong></summary>
-
-| Month | Contributions | Active days | Busiest day | Count |
-| :--- | ---: | ---: | :--- | ---: |
-| Dec 2026 | 8 | 1 | 25 Dec | 8 |
-| Nov 2026 | 0 | 0 | — | — |
-| Oct 2026 | 0 | 0 | — | — |
-| Sept 2026 | 0 | 0 | — | — |
-| Aug 2026 | 0 | 0 | — | — |
-| Jul 2026 | 0 | 0 | — | — |
-| Jun 2026 | 13 | 3 | 23 Jun | 7 |
-| May 2026 | 3 | 1 | 11 May | 3 |
-| Apr 2026 | 0 | 0 | — | — |
-| Mar 2026 | 0 | 0 | — | — |
-| Feb 2026 | 0 | 0 | — | — |
-| Jan 2026 | 0 | 0 | — | — |
-
-</details>
-<!--activity:end-->
 
 <p align="center">
   <a href="mailto:e4fahani@gmail.com"><img src="./assets/contact.svg" width="96%" alt="Let’s talk infrastructure · Get in touch"></a>

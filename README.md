@@ -64,13 +64,13 @@ Right now, I’m exploring **Kubernetes**, **Ansible** and **infrastructure secu
 | Nov 2026 | 0 | 0 | — | — |
 | Oct 2026 | 0 | 0 | — | — |
 | Sept 2026 | 0 | 0 | — | — |
-| Aug 2026 | 15 | 1 | 14 Aug | 15 |
+| Aug 2026 | 0 | 0 | — | — |
 | Jul 2026 | 0 | 0 | — | — |
-| Jun 2026 | 16 | 3 | 23 Jun | 10 |
+| Jun 2026 | 13 | 3 | 23 Jun | 7 |
 | May 2026 | 3 | 1 | 11 May | 3 |
 | Apr 2026 | 0 | 0 | — | — |
 | Mar 2026 | 0 | 0 | — | — |
-| Feb 2026 | 11 | 2 | 11 Feb | 7 |
+| Feb 2026 | 0 | 0 | — | — |
 | Jan 2026 | 0 | 0 | — | — |
 
 </details>

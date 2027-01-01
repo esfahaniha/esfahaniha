@@ -47,13 +47,15 @@ Right now, I’m exploring **Kubernetes**, **Ansible** and **infrastructure secu
 
 ## GitHub activity
 
-<p align="center">
-  <img src="./assets/pulse.svg" width="48%" alt="Contributions and streaks">
-  <img src="./assets/orbit.svg" width="48%" alt="Stars, public repositories and active days">
-  <br>
-  <img src="./assets/timeline.svg" width="96%" alt="Monthly contributions over the past twelve calendar months. Details below.">
-</p>
+<!--activity:start-->
 
+<div align="center">
+  <img src="./assets/pulse.svg" width="48%" alt="Contributions">
+  <img src="./assets/metrics.svg" width="48%" alt="GitHub metrics">
+  <img src="./assets/timeline.svg" width="98%" alt="Monthly contributions">
+</div>
+
+<!--activity:end-->
 
 <p align="center">
   <a href="mailto:e4fahani@gmail.com"><img src="./assets/contact.svg" width="96%" alt="Let’s talk infrastructure · Get in touch"></a>

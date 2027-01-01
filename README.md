@@ -48,13 +48,25 @@ Right now, I’m exploring **Kubernetes**, **Ansible** and **infrastructure secu
 ## GitHub activity
 
 <!--activity:start-->
+<details>
+<summary><strong>Monthly breakdown</strong></summary>
 
-<div align="center">
-  <img src="./assets/pulse.svg" width="48%" alt="Contributions">
-  <img src="./assets/metrics.svg" width="48%" alt="GitHub metrics">
-  <img src="./assets/timeline.svg" width="98%" alt="Monthly contributions">
-</div>
+| Month | Contributions | Active days | Busiest day | Count |
+| :--- | ---: | ---: | :--- | ---: |
+| Jan 2027 | 1 | 1 | 1 Jan | 1 |
+| Dec 2026 | 9 | 1 | 25 Dec | 9 |
+| Nov 2026 | 0 | 0 | — | — |
+| Oct 2026 | 0 | 0 | — | — |
+| Sept 2026 | 0 | 0 | — | — |
+| Aug 2026 | 0 | 0 | — | — |
+| Jul 2026 | 0 | 0 | — | — |
+| Jun 2026 | 13 | 3 | 23 Jun | 7 |
+| May 2026 | 3 | 1 | 11 May | 3 |
+| Apr 2026 | 0 | 0 | — | — |
+| Mar 2026 | 0 | 0 | — | — |
+| Feb 2026 | 0 | 0 | — | — |
 
+</details>
 <!--activity:end-->
 
 <p align="center">

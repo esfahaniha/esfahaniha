@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "entries": [
     {
-      "author": "Brian Tracy",
-      "text": "Happiness comes when you believe in what you are doing, know what you are doing, and love what you are doing.",
+      "author": "Paulo Coelho",
+      "text": "It's the possibility of having a dream come true that makes life interesting.",
       "title": "ZenQuotes.io",
       "topic": "MOTIVATION"
     },
     {
-      "author": "Albert Einstein",
-      "text": "Make Everything As Simple As Possible, But Not Simpler.",
+      "author": "Steve Jobs",
+      "text": "Design Is Not Just What It Looks Like And Feels Like. Design Is How It Works.",
       "title": "DummyJSON",
       "topic": "ENGINEERING"
     },
     {
-      "author": "Muhammad Ali",
-      "text": "The best way to make your dreams come true is to wake up.",
+      "author": "Oprah Winfrey",
+      "text": "Turn Your Wounds Into Wisdom.",
       "title": "DummyJSON",
       "topic": "MOTIVATION"
     }
